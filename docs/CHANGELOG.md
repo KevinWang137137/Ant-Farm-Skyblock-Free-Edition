@@ -1,24 +1,15 @@
 # Changelog
 
-All notable project changes are recorded here.
+## Unreleased — 0.4.0-dev
+- Added an underground nest extension with a central chamber, storage alcove, fungus nursery, access shaft and lighting.
+- Added shared scoreboard objectives for sugar, discoveries, ant companions and progression stage.
+- Added a first-task supply function and optional hidden cache.
+- Expanded in-game help and setup instructions.
+- Sugar reward function is only a prototype hook; it does not yet tame ants.
 
-## 0.3.0-dev — Ecology pocket prototype
+## 0.3.0-dev
+- Added four miniature ecology pockets: damp moss, leaf litter, dry sand and gravel edge.
+- Added the antfarm/ecology function.
 
-- Added `/function antfarm/ecology` with damp moss, leaf litter, dry sand, and gravel-edge pockets.
-- Expanded in-game help and documented the recommended habitat-then-ecology build order.
-- Kept the work as a command-built prototype pending Bedrock 26.70 runtime testing.
-
-## 0.2.0-dev — First habitat prototype
-
-- Added `/function antfarm/build` to construct a small glass habitat around the player.
-- Added a simple nest landmark, pond, garden patch, and entrance.
-- Expanded in-game help and build/test notes.
-- Aligned behavior and resource pack versions at 0.2.0.
-- Removed the undocumented load.json hook; kept the documented tick.json entry with an intentionally empty tick function.
-
-## 0.1.0 — Project foundation
-
-- Added the initial project plan and milestone acceptance criteria.
-- Added behavior pack and resource pack manifest scaffolding.
-- Defined the repository layout and originality/asset policy.
-- No playable world or in-game gameplay systems were included.
+## 0.2.0-dev
+- Added the initial glass habitat builder and pack scaffolding.

@@ -1,24 +1,29 @@
-# Build notes — 0.3.0-dev
+# Build and test notes
 
-## Added
+## Current repository state
 
-- `/function antfarm/build`: creates the 17×17 glass habitat shell and initial landmarks.
-- `/function antfarm/ecology`: adds four distinct miniature ecology pockets: damp moss, leaf litter, dry sand, and gravel edge.
-- Help and README now document the recommended build order.
-- Behavior/resource pack versions remain aligned at 0.2.0 pending the next manifest bump after runtime validation.
+- Target client: Minecraft Bedrock 26.70 (not yet verified in-game).
+- Behavior and resource pack manifests are present.
+- Habitat builder: /function antfarm/build.
+- Ecology pockets: /function antfarm/ecology.
+- Underground nest: /function antfarm/nest.
+- Setup and progression: /function antfarm/start, /function antfarm/progression, /function antfarm/quest_start.
+- Optional cache: /function antfarm/secret.
 
-## Test procedure
+## Recommended test order
 
-1. Import the behavior pack into a disposable Creative world.
-2. Activate the pack and enable cheats.
-3. Stand in a large, empty, flat area.
-4. Run `/function antfarm/build`.
-5. Without moving, run `/function antfarm/ecology`.
-6. Run `/function antfarm/help` and check the Content Log for command errors.
+1. Create a disposable Creative world in Bedrock 26.70.
+2. Enable cheats and activate both packs.
+3. Run build, ecology and nest from one fixed center point.
+4. Check for unknown block identifiers or command syntax errors in chat and Content Log.
+5. Run setup/progression functions and confirm scoreboard objectives initialize.
+6. Inspect the nest access shaft, chamber, storage alcove and nursery.
+7. Save, exit, reopen and confirm the build persists.
 
-## Compatibility and known limitations
+## Known limitations
 
-- This is a command-generated construction prototype, not a finished authored world or a `.mcworld` export.
-- The ecology pockets use vanilla Bedrock block identifiers; actual execution still needs validation in the target 26.70 client.
-- No custom ant entities, taming, riding, custom textures, or custom models are included yet.
-- Bedrock 26.70 remains the target, not a verified compatibility claim.
+- The project is not a complete world save and has no verified .mcworld artifact yet.
+- The three original ant entities, custom models/textures, sugar taming, riding, and role-specific AI remain to be implemented.
+- reward_sugar is a prototype reward hook and can be called repeatedly; it is not an inventory-validated exchange.
+- Block IDs and block-state syntax must be checked in the target client.
+- No claim of Bedrock 26.70 runtime testing is made by repository-only checks.

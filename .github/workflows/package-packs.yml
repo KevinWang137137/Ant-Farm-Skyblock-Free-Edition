@@ -1,0 +1,32 @@
+name: Package Add-on
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "behavior_pack/**"
+      - "resource_pack/**"
+      - ".github/workflows/package-packs.yml"
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON files
+        run: |
+          find behavior_pack resource_pack -name '*.json' -print0 | while IFS= read -r -d '' file; do
+            python -m json.tool "$file" >/dev/null
+          done
+      - name: Package behavior pack
+        run: cd behavior_pack && zip -qr ../Ant-Farm-Skyblock-BP.mcpack .
+      - name: Package resource pack
+        run: cd resource_pack && zip -qr ../Ant-Farm-Skyblock-RP.mcpack .
+      - name: Package combined add-on
+        run: zip -q Ant-Farm-Skyblock-Free-Edition.mcaddon Ant-Farm-Skyblock-BP.mcpack Ant-Farm-Skyblock-RP.mcpack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Ant-Farm-Skyblock-Free-Edition-addon
+          path: |
+            Ant-Farm-Skyblock-Free-Edition.mcaddon
+            Ant-Farm-Skyblock-BP.mcpack
+            Ant-Farm-Skyblock-RP.mcpack

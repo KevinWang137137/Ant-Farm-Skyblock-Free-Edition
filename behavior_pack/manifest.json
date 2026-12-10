@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Ant Farm Skyblock: Free Edition BP",
+    "description": "Gameplay systems and original ant companions for Ant Farm Skyblock: Free Edition.",
+    "uuid": "9a6d1b42-7f31-4d8a-9c25-6f0a2b7e1d43",
+    "version": [
+      0,
+      5,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "description": "Behavior data module",
+      "type": "data",
+      "uuid": "2f8c4e71-3a95-4b62-8d10-5c7e9a1f6b34",
+      "version": [
+        0,
+        5,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c3e7a912-5d48-4f0b-a631-8b2d6e9f4c75",
+      "version": [
+        0,
+        5,
+        0
+      ]
+    }
+  ]
+}

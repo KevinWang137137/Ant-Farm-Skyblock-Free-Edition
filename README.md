@@ -1,2 +1,39 @@
-# Ant-Farm-Skyblock-Free-Edition
-🐜 A free fan-made Minecraft Bedrock map inspired by Lifeboat's Ant Farm Skyblock! Survive in a miniature ant farm, explore biomes, tame and ride ants, gather resources, and uncover secrets. Target: Bedrock 26.70. Free to play!
+# Ant Farm Skyblock: Free Edition
+
+🐜 A free, unofficial fan-made Minecraft Bedrock map inspired by the public concept of Lifeboat's Ant Farm Skyblock.
+
+**Target:** Minecraft Bedrock 26.70  
+**Status:** Early development — project scaffold only; no playable world has been released yet.
+
+## Project goals
+
+- Build a miniature ant-farm survival world with a clear sense of scale.
+- Create several distinct ecological areas to explore.
+- Add three original ant variants with different gameplay roles.
+- Develop a sugar-based taming loop and ant riding.
+- Build resource progression, secrets, and optional multiplayer support.
+- Package the finished map as an importable `.mcworld`.
+
+This is an independent fan project. It is not affiliated with, endorsed by, or sponsored by Lifeboat or Mojang. It will not include ripped files, code, textures, or other proprietary assets from the original Marketplace map.
+
+## Repository layout
+
+- `behavior_pack/` — gameplay logic and data.
+- `resource_pack/` — original textures, models, sounds, and language files.
+- `docs/` — design decisions, implementation notes, and test records.
+- `world/` — world-building source and export preparation.
+
+## Development milestones
+
+1. **Foundation:** repository structure, pack manifests, and design specification.
+2. **World prototype:** spawn area, glass farm boundary, scale landmarks, and first survival loop.
+3. **Ecology:** distinct regions, resources, and exploration routes.
+4. **Ant gameplay:** three ant types, taming, riding, and abilities.
+5. **Progression:** crafting, secrets, rewards, and multiplayer testing.
+6. **Release:** compatibility checks and a tested `.mcworld` package.
+
+See [the project plan](docs/PROJECT_PLAN.md) for the initial design and acceptance criteria.
+
+## Current status
+
+The repository currently contains the project foundation. The behavior/resource pack manifests are scaffolding and still require validation in the target Bedrock build. No in-game feature should be considered complete until it has been tested.

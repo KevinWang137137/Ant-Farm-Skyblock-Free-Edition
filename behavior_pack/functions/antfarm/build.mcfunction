@@ -1,6 +1,4 @@
-# Prototype habitat builder.
-# Stand on the location where the center of the habitat should be.
-# This builds a 17x17 glass enclosure with a simple nest, pond, and garden.
+# Prototype habitat builder. Stand where the habitat center should be.
 fill ~-8 ~-1 ~-8 ~8 ~-1 ~8 grass_block
 fill ~-8 ~-4 ~-8 ~8 ~-2 ~8 dirt
 fill ~-8 ~ ~-8 ~8 ~4 ~-8 glass
@@ -24,6 +22,6 @@ setblock ~3 ~2 ~4 oak_log
 setblock ~-2 ~ ~2 lantern
 setblock ~-2 ~ ~3 barrel
 setblock ~-2 ~ ~4 crafting_table
-tellraw @s {"rawtext":[{"text":"§a[Ant Farm] §fHabitat prototype built around your position. The glass gate is on the positive Z side."}]}
+tellraw @s {"rawtext":[{"text":"§a[Ant Farm] §fHabitat built. Glass gate is on the positive Z side."}]}
 title @s title §aTHE NEST
 title @s subtitle §fA small beginning

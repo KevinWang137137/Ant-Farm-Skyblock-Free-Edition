@@ -1,4 +1,3 @@
-# Apply the intended calm survival starting conditions.
 gamerule doimmediaterespawn true
 gamerule doinsomnia false
 gamerule mobgriefing false

@@ -1,0 +1,3 @@
+entity.antfarm:worker_ant.name=Worker Ant
+entity.antfarm:scout_ant.name=Scout Ant
+entity.antfarm:guard_ant.name=Guard Ant

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "antfarm:scout_ant",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/ant"
+      },
+      "geometry": {
+        "default": "geometry.antfarm_ant"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ],
+      "spawn_egg": {
+        "base_color": "#C58A32",
+        "overlay_color": "#26140E"
+      }
+    }
+  }
+}

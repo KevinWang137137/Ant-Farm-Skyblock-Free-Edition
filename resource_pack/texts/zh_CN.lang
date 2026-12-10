@@ -1,0 +1,3 @@
+entity.antfarm:worker_ant.name=工蚁
+entity.antfarm:scout_ant.name=侦察蚁
+entity.antfarm:guard_ant.name=卫兵蚁

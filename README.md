@@ -3,7 +3,18 @@
 🐜 A free, unofficial fan-made Minecraft Bedrock map inspired by the public concept of Lifeboat's Ant Farm Skyblock.
 
 **Target:** Minecraft Bedrock 26.70  
-**Status:** Early development — project scaffold only; no playable world has been released yet.
+**Status:** Early development — first command-built habitat prototype; not yet a finished world or downloadable `.mcworld`.
+
+## Current prototype
+
+The behavior pack now includes a habitat builder. In a disposable Creative test world with the behavior pack active and cheats enabled:
+
+1. Stand in a large, empty, flat area.
+2. Run `/function antfarm/build` to construct a 17×17 glass enclosure around your position.
+3. Run `/function antfarm/help` to view the available commands.
+4. Run `/function antfarm/start` to apply the intended calm starting rules.
+
+**Warning:** the build function replaces blocks in its footprint and the space above it. Test it away from existing builds.
 
 ## Project goals
 
@@ -34,6 +45,6 @@ This is an independent fan project. It is not affiliated with, endorsed by, or s
 
 See [the project plan](docs/PROJECT_PLAN.md) for the initial design and acceptance criteria.
 
-## Current status
+## Compatibility
 
-The repository currently contains the project foundation. The behavior/resource pack manifests are scaffolding and still require validation in the target Bedrock build. No in-game feature should be considered complete until it has been tested.
+Bedrock 26.70 is the target, not a verified compatibility claim. The pack must be loaded in that exact client build and checked with the Content Log before any release is described as tested.

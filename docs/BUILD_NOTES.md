@@ -1,22 +1,25 @@
-# Build notes — 0.1.1-dev
+# Build notes — 0.2.0-dev
 
-## Added in this development pass
+## Added
 
-- Behavior pack load and tick function entry points.
-- A manual start function for the initial survival atmosphere.
-- A help function documenting the current test commands.
+- A first in-game habitat construction function: `/function antfarm/build`.
+- The prototype builds a 17×17 glass enclosure around the command executor, with a simple entrance, nest landmark, pond, and garden patch.
+- Help text now documents the build command.
+- Behavior/resource pack versions are aligned at 0.2.0.
 
-## How to test the behavior pack
+## Test procedure
 
-1. Import or copy the behavior pack into the Bedrock development behavior-pack directory.
-2. Create a disposable Creative test world in the target Bedrock client.
-3. Activate the behavior pack.
-4. Run `/function antfarm/help`, then `/function antfarm/start`.
-5. Re-enter the world and confirm the pack loads without content-log errors.
+1. Import the behavior pack into a disposable Creative world.
+2. Activate the pack and enable cheats.
+3. Stand in a large, empty, flat area. The builder uses coordinates relative to the executing player and will replace blocks in its 17×17 footprint and the space above it.
+4. Run `/function antfarm/build`.
+5. Run `/function antfarm/help` to confirm command registration.
+6. Check the Content Log for command errors.
 
-## Important limitations
+## Compatibility and known limitations
 
-- This is not yet a world save or a `.mcworld` export.
-- The first nest, glass enclosure, terrain, and resource layout still need to be built in a world editor or in-game.
-- No custom ant entity is included yet; it will be added only with a matching tested resource-pack entity definition and original model/texture.
-- Bedrock 26.70 compatibility is a target, not a verified claim. The pack must be opened in that exact client build and checked before release.
+- Bedrock function files and `tick.json` are supported formats; the official Microsoft tick.json guide confirms that tick functions run 20 times per second and execute before the world is fully loaded. The current tick function is intentionally empty to avoid unnecessary per-tick work.
+- A `load.json` file is not part of the documented Bedrock function-pack entry-point format, so it is not used.
+- The build function is a command-generated prototype, not a finished authored world. It does not generate a standalone world save or `.mcworld`.
+- No custom ant entities, taming, riding, custom textures, or custom models are included yet.
+- Bedrock 26.70 remains the target. Actual loading and in-game command validation still require testing in that exact client build.

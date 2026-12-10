@@ -1,25 +1,24 @@
-# Build notes — 0.2.0-dev
+# Build notes — 0.3.0-dev
 
 ## Added
 
-- A first in-game habitat construction function: `/function antfarm/build`.
-- The prototype builds a 17×17 glass enclosure around the command executor, with a simple entrance, nest landmark, pond, and garden patch.
-- Help text now documents the build command.
-- Behavior/resource pack versions are aligned at 0.2.0.
+- `/function antfarm/build`: creates the 17×17 glass habitat shell and initial landmarks.
+- `/function antfarm/ecology`: adds four distinct miniature ecology pockets: damp moss, leaf litter, dry sand, and gravel edge.
+- Help and README now document the recommended build order.
+- Behavior/resource pack versions remain aligned at 0.2.0 pending the next manifest bump after runtime validation.
 
 ## Test procedure
 
 1. Import the behavior pack into a disposable Creative world.
 2. Activate the pack and enable cheats.
-3. Stand in a large, empty, flat area. The builder uses coordinates relative to the executing player and will replace blocks in its 17×17 footprint and the space above it.
+3. Stand in a large, empty, flat area.
 4. Run `/function antfarm/build`.
-5. Run `/function antfarm/help` to confirm command registration.
-6. Check the Content Log for command errors.
+5. Without moving, run `/function antfarm/ecology`.
+6. Run `/function antfarm/help` and check the Content Log for command errors.
 
 ## Compatibility and known limitations
 
-- Bedrock function files and `tick.json` are supported formats; the official Microsoft tick.json guide confirms that tick functions run 20 times per second and execute before the world is fully loaded. The current tick function is intentionally empty to avoid unnecessary per-tick work.
-- A `load.json` file is not part of the documented Bedrock function-pack entry-point format, so it is not used.
-- The build function is a command-generated prototype, not a finished authored world. It does not generate a standalone world save or `.mcworld`.
+- This is a command-generated construction prototype, not a finished authored world or a `.mcworld` export.
+- The ecology pockets use vanilla Bedrock block identifiers; actual execution still needs validation in the target 26.70 client.
 - No custom ant entities, taming, riding, custom textures, or custom models are included yet.
-- Bedrock 26.70 remains the target. Actual loading and in-game command validation still require testing in that exact client build.
+- Bedrock 26.70 remains the target, not a verified compatibility claim.

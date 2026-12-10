@@ -2,6 +2,12 @@
 
 All notable project changes are recorded here.
 
+## 0.3.0-dev — Ecology pocket prototype
+
+- Added `/function antfarm/ecology` with damp moss, leaf litter, dry sand, and gravel-edge pockets.
+- Expanded in-game help and documented the recommended habitat-then-ecology build order.
+- Kept the work as a command-built prototype pending Bedrock 26.70 runtime testing.
+
 ## 0.2.0-dev — First habitat prototype
 
 - Added `/function antfarm/build` to construct a small glass habitat around the player.

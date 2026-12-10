@@ -1,33 +1,35 @@
 # Ant Farm Skyblock: Free Edition
 
-🐜 A free, unofficial fan-made Minecraft Bedrock map inspired by the public concept of Lifeboat's Ant Farm Skyblock.
+🐜 A free, unofficial fan-made Minecraft Bedrock add-on and map prototype inspired by the public concept of Lifeboat's Ant Farm Skyblock.
 
 **Target:** Minecraft Bedrock 26.70  
-**Status:** Development prototype; runtime compatibility and final world packaging are not yet verified.
+**Status:** Development prototype; runtime compatibility and a complete downloadable world are not yet verified.
 
-## Prototype setup
+## Quick setup
 
-Use a new Creative world with cheats enabled and activate both packs. In a large, empty flat area, stand at one fixed center for the first three commands:
+1. Create a **new Creative world** with cheats enabled.
+2. Activate both the Ant Farm behavior pack and resource pack.
+3. Stand in a large, empty flat area where the habitat should be centered.
+4. Run `/function antfarm/create` to build the habitat, ecology pockets and underground nest, initialize progression, and start the first task.
+5. Run `/function antfarm/ants` to summon the worker, scout and guard ants.
 
-1. `/function antfarm/build` — glass habitat, pond, garden and landmarks.
-2. `/function antfarm/ecology` — four ecological pockets.
-3. `/function antfarm/nest` — underground chamber, storage, fungus nursery and access shaft.
-4. `/function antfarm/start` — calm survival rules.
-5. `/function antfarm/progression` — shared scoreboard objectives.
-6. `/function antfarm/quest_start` — first task and starter supplies.
-7. `/function antfarm/ants` — summon worker, scout and guard ants.
-8. `/function antfarm/secret` — optional hidden cache.
-9. `/function antfarm/help` — command list.
+For manual building, run `/function antfarm/build`, `/function antfarm/ecology`, and `/function antfarm/nest` in that order from the same center position.
 
-Feed **sugar** to an ant to attempt taming. Interact with a tamed ant to mount it. The worker follows at a standard pace, the scout is faster, and the guard has a basic hostile-mob defense goal. These are original project roles.
+## Prototype systems
 
-**Warning:** construction functions replace blocks in their footprints and nearby underground volume. Use a disposable test world.
+- Glass habitat with a garden, pond, path and landmarks.
+- Four miniature ecology pockets: damp moss, leaf litter, dry sand and gravel edge.
+- Underground nest with a central chamber, storage alcove, fungus nursery and access shaft.
+- Three original ant roles: worker, scout and guard.
+- Starter task, shared progression objectives and optional hidden cache.
 
-## Current limitations
+Feed **sugar** to an ant to attempt taming. Interact with a tamed ant to attempt riding. Ant AI, taming and riding still require in-client verification.
 
-- Custom ants now have behavior and client entity definitions plus a simple original pixel-art texture/model. Visual appearance, AI and riding still require in-client testing.
-- The progression and sugar reward functions are prototypes, not a finished quest economy.
-- There is no complete world save or verified `.mcworld` artifact yet.
+## Important warnings and limitations
+
+- **Use a disposable test world.** Construction functions replace blocks within their footprints and nearby underground volume.
+- There is no complete world save or verified `.mcworld` artifact yet; this repository currently packages the behavior and resource packs as an add-on.
 - Bedrock 26.70 is the target, not a verified compatibility claim. Check the Content Log in the exact client build.
+- The progression and sugar reward functions are prototypes, not a finished quest economy.
 
 This independent fan project is not affiliated with Lifeboat or Mojang and contains no extracted proprietary assets from the Marketplace map.

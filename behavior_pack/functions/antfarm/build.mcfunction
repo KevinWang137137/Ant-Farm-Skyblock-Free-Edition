@@ -1,16 +1,15 @@
-# Natural floating island. The player is positioned at the island's spawn center.
-# Broad grassy crown with tapered dirt and stone underside.
-fill ~-10 ~-1 ~-10 ~10 ~-1 ~10 grass_block
-fill ~-13 ~-1 ~-6 ~13 ~-1 ~6 grass_block
-fill ~-6 ~-1 ~-13 ~6 ~-1 ~13 grass_block
-fill ~-10 ~-2 ~-10 ~10 ~-4 ~10 dirt
-fill ~-13 ~-2 ~-6 ~13 ~-4 ~6 dirt
-fill ~-6 ~-2 ~-13 ~6 ~-4 ~13 dirt
-fill ~-8 ~-5 ~-8 ~8 ~-7 ~8 dirt
-fill ~-10 ~-5 ~-4 ~10 ~-7 ~4 dirt
-fill ~-4 ~-5 ~-10 ~4 ~-7 ~10 dirt
-fill ~-5 ~-8 ~-5 ~5 ~-11 ~5 stone
-fill ~-2 ~-12 ~-2 ~2 ~-15 ~2 stone
+# Large 64x64 floating island platform. Surface level is Y=179.
+# Full grass platform, with layered dirt and stone underside.
+fill ~-32 ~-1 ~-32 ~31 ~-1 ~31 grass_block
+fill ~-32 ~-2 ~-32 ~31 ~-4 ~31 dirt
+fill ~-28 ~-5 ~-28 ~27 ~-7 ~27 dirt
+fill ~-20 ~-8 ~-20 ~19 ~-10 ~19 stone
+fill ~-12 ~-11 ~-12 ~11 ~-14 ~11 stone
+# Continuous glass perimeter wall: all four sides, seven blocks high.
+fill ~-32 ~ ~-32 ~31 ~6 ~-32 glass
+fill ~-32 ~ ~31 ~31 ~6 ~31 glass
+fill ~-32 ~ ~-31 ~-32 ~6 ~30 glass
+fill ~31 ~ ~-31 ~31 ~6 ~30 glass
 # Natural surface paths and a small pond.
 fill ~-1 ~-1 ~-10 ~1 ~-1 ~8 dirt_path
 fill ~4 ~-1 ~-5 ~7 ~-1 ~-2 water
@@ -31,9 +30,9 @@ setblock ~2 ~ ~5 crafting_table
 setblock ~3 ~ ~5 barrel
 setblock ~2 ~ ~6 lantern
 setblock ~-2 ~ ~5 campfire
-# Rocky outcrops on the island rim.
+# Rocky outcrops.
 fill ~8 ~-1 ~7 ~10 ~-1 ~9 andesite
 fill ~-10 ~-1 ~-9 ~-8 ~-1 ~-7 mossy_cobblestone
-tellraw @s {"rawtext":[{"text":"§a[Ant Farm] §fYour floating island is ready. Explore the surface and the underground nest."}]}
+tellraw @s {"rawtext":[{"text":"§a[Ant Farm] §fYour expanded 64x64 glass-enclosed island is ready."}]}
 title @s title §aANT FARM ISLAND
-title @s subtitle §fYour tiny world begins here
+title @s subtitle §fA much larger world begins here

@@ -3,7 +3,7 @@
 🐜 A free, unofficial fan-made Minecraft Bedrock add-on and map prototype inspired by the public concept of Lifeboat's Ant Farm Skyblock.
 
 **Target:** Minecraft Bedrock 26.70  
-**Build:** v0.1.0-alpha.4  
+**Build:** v0.1.0-alpha.5  
 **Status:** Safer automatic island start with a cleared void area; requires in-client testing.
 
 ## Quick start
@@ -32,7 +32,9 @@ The initialization runs once per world. The island spawn is saved at the center 
 - The bedrock layer at Y=-64 is also removed inside the cleared 192 × 192 area; the area is void from Y=-64 through Y=179.
 - The build workflow checks JSON, JavaScript syntax and archive integrity. It cannot replace testing in the exact Bedrock client.
 - Bedrock 26.70 is the target version; compatibility must be confirmed in-game.
-- Use a **new test world** for the cleanest test. Alpha.4 uses a new initialization flag. For reliable testing, create a new world rather than reusing a world initialized by an earlier alpha.
+- Use a **new test world** for the cleanest test. Alpha.5 uses a new initialization flag. For reliable testing, create a new world rather than reusing a world initialized by an earlier alpha.
 - Ant AI, taming, riding and the full quest progression remain prototype features.
 
 This independent fan project is not affiliated with Lifeboat or Mojang and contains no extracted proprietary assets from the Marketplace map.
+
+Alpha 5 waits for the player to finish loading, keeps them in spectator mode during setup, verifies the island surface at 0,179,0 before setting the initialized flag, and sets both the world default spawn and each joining player's spawn point to the island.

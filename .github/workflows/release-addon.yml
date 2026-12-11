@@ -33,13 +33,13 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0-alpha.6
-          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.6
+          tag_name: v0.1.0-alpha.7
+          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.7
           prerelease: true
           make_latest: false
           generate_release_notes: true
           body: |
-            ## Ant Farm Skyblock Free Edition — Alpha 6
+            ## Ant Farm Skyblock Free Edition — Alpha 7
 
             ### Fixes and additions
             - Prevent first-spawn fall damage by keeping the player in spectator mode during setup.

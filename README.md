@@ -3,7 +3,7 @@
 🐜 A free, unofficial fan-made Minecraft Bedrock add-on and map prototype inspired by the public concept of Lifeboat's Ant Farm Skyblock.
 
 **Target:** Minecraft Bedrock 26.70  
-**Build:** v0.1.0-alpha.6  
+**Build:** v0.1.0-alpha.7  
 **Status:** Safer automatic island start with a cleared void area; requires in-client testing.
 
 ## Quick start
@@ -37,7 +37,10 @@ The initialization runs once per world. The island spawn is saved at the center 
 
 This independent fan project is not affiliated with Lifeboat or Mojang and contains no extracted proprietary assets from the Marketplace map.
 
-Alpha 6 waits for the player to finish loading, keeps them in spectator mode during setup, verifies the island surface at 0,179,0 before setting the initialized flag, and sets both the world default spawn and each joining player's spawn point to the island.
+Alpha 7 waits for the player to finish loading, keeps them in spectator mode during setup, verifies the island surface at 0,179,0 before setting the initialized flag, and sets both the world default spawn and each joining player's spawn point to the island.
 
 
-Alpha 6 fixes a startup TypeError by reading Entity.isValid as a boolean property rather than calling it as a function. This restores the automatic island initialization path; verify in a new Bedrock world.
+Alpha 7 fixes a startup TypeError by reading Entity.isValid as a boolean property rather than calling it as a function. This restores the automatic island initialization path; verify in a new Bedrock world.
+
+
+Alpha 7 expands the island surface to 64×64 blocks, adds a continuous seven-block-high glass perimeter wall, and loads the 64×64 island footprint with a temporary ticking area before clearing the full vertical column from Y=-64 through Y=179 (including bedrock). The temporary ticking area is removed after generation.

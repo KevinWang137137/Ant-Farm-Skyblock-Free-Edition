@@ -16,7 +16,7 @@ function isIslandBuilt(dimension) {
 }
 
 function finishPlayer(player) {
-  if (!player.isValid()) return;
+  if (!player.isValid) return;
   player.teleport(ISLAND_SPAWN, { dimension: world.getDimension("overworld") });
   player.setSpawnPoint({ ...ISLAND_SPAWN, dimension: world.getDimension("overworld") });
   player.setGameMode(GameMode.survival);
@@ -24,7 +24,7 @@ function finishPlayer(player) {
 }
 
 function holdPlayerSafe(player) {
-  if (!player.isValid()) return;
+  if (!player.isValid) return;
   player.setGameMode(GameMode.spectator);
   player.teleport(ISLAND_SPAWN, { dimension: world.getDimension("overworld") });
 }
@@ -32,7 +32,7 @@ function holdPlayerSafe(player) {
 function waitForIsland(player, attempts = 0) {
   system.runTimeout(() => {
     try {
-      if (!player.isValid()) return;
+      if (!player.isValid) return;
       if (world.getDynamicProperty(WORLD_FLAG) === true && isIslandBuilt(world.getDimension("overworld"))) {
         finishPlayer(player);
         waitingPlayers.delete(player.id);
@@ -45,7 +45,7 @@ function waitForIsland(player, attempts = 0) {
       }
       waitForIsland(player, attempts + 1);
     } catch (error) {
-      if (player.isValid()) player.sendMessage("§c[Ant Farm] Spawn error: " + String(error));
+      if (player.isValid) player.sendMessage("§c[Ant Farm] Spawn error: " + String(error));
       waitingPlayers.delete(player.id);
     }
   }, 20);
@@ -57,7 +57,7 @@ world.afterEvents.playerSpawn.subscribe((event) => {
   // Let the player entity and its dimension finish loading before teleporting or running commands.
   system.runTimeout(() => {
     try {
-      if (!player.isValid()) return;
+      if (!player.isValid) return;
       const overworld = world.getDimension("overworld");
       if (world.getDynamicProperty(WORLD_FLAG) === true && isIslandBuilt(overworld)) {
         finishPlayer(player);
@@ -83,7 +83,7 @@ world.afterEvents.playerSpawn.subscribe((event) => {
         // Do not mark the world initialized until the expected island surface exists.
         system.runTimeout(() => {
           try {
-            if (!player.isValid()) return;
+            if (!player.isValid) return;
             if (!isIslandBuilt(overworld)) {
               throw new Error("Expected grass island block was not found at 0,179,0.");
             }

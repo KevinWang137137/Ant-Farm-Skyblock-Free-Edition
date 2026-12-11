@@ -33,28 +33,26 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0-alpha.7
-          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.7
+          tag_name: v0.1.0-alpha.8
+          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.8
           prerelease: true
           make_latest: false
           generate_release_notes: true
           body: |
-            ## Ant Farm Skyblock Free Edition — Alpha 7
+            ## Ant Farm Skyblock Free Edition — Alpha 8
 
-            ### Fixes and additions
-            - Prevent first-spawn fall damage by keeping the player in spectator mode during setup.
-            - Generate the island before returning the player to survival on the grass platform.
-            - Clear a 192 × 192 vertical area beneath the island from Y=-64 through Y=179, including the bedrock layer.
-            - Use the supplied Ant Farm Skyblock artwork as the pack icon in both behavior and resource packs.
-            - Use a new per-world initialization flag for this release.
+            ### Fixes
+            - Remove the newly introduced ticking-area commands from first-spawn generation; alpha.8 returns to the known-working alpha.6 command flow for clearing and building.
+            - Keep the existing spectator safety gate and grass-block verification before switching to survival.
+            - Preserve the 64 × 64 glass-enclosed island and the 64 × 64 void-clearing footprint.
+            - Keep the supplied Ant Farm Skyblock artwork as both pack icons.
 
             ### Install
             Import the .mcaddon, create a new world, enable both BP and RP, and enter the world. The island is generated automatically on first spawn.
 
-            ### Status and limitations
-            - This is an early alpha and has not been verified in-client.
-            - The cleared void is limited to the 192 × 192 area around the island; terrain may remain beyond it.
-            - Target version: Bedrock 26.70.
+            ### Status
+            Early alpha. The package workflow validates JSON, JavaScript syntax and archive integrity; in-client gameplay still requires testing.
+            Target version: Bedrock 26.70.
           files: |
             Ant-Farm-Skyblock-Free-Edition.mcaddon
             Ant-Farm-Skyblock-BP.mcpack

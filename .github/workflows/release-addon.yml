@@ -33,20 +33,20 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0-alpha.3
-          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.3
+          tag_name: v0.1.0-alpha.4
+          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.4
           prerelease: true
           make_latest: false
           generate_release_notes: true
           body: |
-            ## Ant Farm Skyblock Free Edition — Alpha 3
+            ## Ant Farm Skyblock Free Edition — Alpha 4
 
             ### Fixes and additions
             - Prevent first-spawn fall damage by keeping the player in spectator mode during setup.
             - Generate the island before returning the player to survival on the grass platform.
-            - Clear a 192 × 192 vertical area beneath the island down to the preserved bedrock floor.
-            - Add a custom pack icon to both behavior and resource packs.
-            - Use a new per-world initialization flag so alpha.2 worlds can receive the corrected setup.
+            - Clear a 192 × 192 vertical area beneath the island from Y=-64 through Y=179, including the bedrock layer.
+            - Use the supplied Ant Farm Skyblock artwork as the pack icon in both behavior and resource packs.
+            - Use a new per-world initialization flag for this release.
 
             ### Install
             Import the .mcaddon, create a new world, enable both BP and RP, and enter the world. The island is generated automatically on first spawn.

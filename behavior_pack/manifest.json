@@ -2,39 +2,35 @@
   "format_version": 2,
   "header": {
     "name": "Ant Farm Skyblock: Free Edition BP",
-    "description": "Gameplay systems and original ant companions for Ant Farm Skyblock: Free Edition.",
+    "description": "Automatic sky-island start, habitat systems and original ant companions.",
     "uuid": "9a6d1b42-7f31-4d8a-9c25-6f0a2b7e1d43",
-    "version": [
-      0,
-      5,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      26,
-      70
-    ]
+    "version": [0, 6, 0],
+    "min_engine_version": [1, 26, 70]
   },
   "modules": [
     {
       "description": "Behavior data module",
       "type": "data",
       "uuid": "2f8c4e71-3a95-4b62-8d10-5c7e9a1f6b34",
-      "version": [
-        0,
-        5,
-        0
-      ]
+      "version": [0, 6, 0]
+    },
+    {
+      "description": "Automatic island initialization script",
+      "type": "script",
+      "language": "javascript",
+      "uuid": "6d9a4c21-8e73-4b50-a2f6-1c9e7d3b5a84",
+      "version": [0, 6, 0],
+      "entry": "scripts/main.js"
     }
   ],
   "dependencies": [
     {
       "uuid": "c3e7a912-5d48-4f0b-a631-8b2d6e9f4c75",
-      "version": [
-        0,
-        5,
-        0
-      ]
+      "version": [0, 6, 0]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
     }
   ]
 }

@@ -33,28 +33,27 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0-alpha.2
-          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.2
+          tag_name: v0.1.0-alpha.3
+          name: Ant Farm Skyblock Free Edition v0.1.0-alpha.3
           prerelease: true
           make_latest: false
           generate_release_notes: true
           body: |
-            ## Ant Farm Skyblock Free Edition — Alpha 2
+            ## Ant Farm Skyblock Free Edition — Alpha 3
 
-            This update changes the add-on from a manual setup prototype to an automatic first-spawn island prototype.
-
-            ### Included
-            - Script API first-spawn initialization; no setup command is required
-            - Floating natural island with a tapered underside, surface ecology and starter work area
-            - Underground nest, starter task and ant companions
-            - One-time per-world initialization and saved island spawn point
+            ### Fixes and additions
+            - Prevent first-spawn fall damage by keeping the player in spectator mode during setup.
+            - Generate the island before returning the player to survival on the grass platform.
+            - Clear a 192 × 192 vertical area beneath the island down to the preserved bedrock floor.
+            - Add a custom pack icon to both behavior and resource packs.
+            - Use a new per-world initialization flag so alpha.2 worlds can receive the corrected setup.
 
             ### Install
-            Import the `.mcaddon`, create a **new world**, enable both BP and RP, and enter the world. The island is generated automatically on first spawn.
+            Import the .mcaddon, create a new world, enable both BP and RP, and enter the world. The island is generated automatically on first spawn.
 
             ### Status and limitations
-            - This is still an early alpha and has not been verified in-client.
-            - The add-on builds the island above the normal Overworld; it does not replace Minecraft's native world generator or remove all surrounding terrain.
+            - This is an early alpha and has not been verified in-client.
+            - The cleared void is limited to the 192 × 192 area around the island; terrain may remain beyond it.
             - Target version: Bedrock 26.70.
           files: |
             Ant-Farm-Skyblock-Free-Edition.mcaddon

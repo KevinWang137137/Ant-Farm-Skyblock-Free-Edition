@@ -4,15 +4,27 @@
     "name": "Ant Farm Skyblock: Free Edition RP",
     "description": "Original ant model, texture, localization and pack icon assets.",
     "uuid": "c3e7a912-5d48-4f0b-a631-8b2d6e9f4c75",
-    "version": [0, 7, 0],
-    "min_engine_version": [1, 26, 70]
+    "version": [
+      0,
+      8,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
   },
   "modules": [
     {
       "description": "Resource assets module",
       "type": "resources",
       "uuid": "7b2d5f90-1c63-4e8a-b547-9d0f3a6c2e81",
-      "version": [0, 7, 0]
+      "version": [
+        0,
+        8,
+        0
+      ]
     }
   ]
 }

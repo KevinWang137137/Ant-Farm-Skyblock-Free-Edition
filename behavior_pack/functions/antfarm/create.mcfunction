@@ -1,4 +1,6 @@
-# Automatic one-time world setup. Called by the first-spawn script.
+# Automatic one-time world setup. The script holds the player in spectator mode.
+# Clear the Overworld below the island, then build the island at y=180.
+function antfarm/clear_void
 function antfarm/build
 function antfarm/ecology
 function antfarm/nest
